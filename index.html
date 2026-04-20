@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV DWI SURDIANA - Full Stack & DevOps Engineer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e40af;
+            --accent-color: #3b82f6;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --bg-light: #f9fafb;
+            --bg-white: #ffffff;
+            --border-color: #e5e7eb;
+            --success-color: #10b981;
+            --warning-color: #f59e0b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: var(--bg-white);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Header Section */
+        .header {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            padding: 20px 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 200px;
+            height: 200px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .name-section h1 {
+            font-size: 34px;
+            font-weight: 800;
+            margin-bottom: 3px;
+            letter-spacing: -0.5px;
+        }
+
+        .name-section .subtitle {
+            font-size: 16px;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+
+        .contact-info {
+            text-align: right;
+            font-size: 13px;
+        }
+
+        .contact-info p {
+            margin: 3px 0;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 6px;
+        }
+
+        .contact-info i {
+            width: 16px;
+            opacity: 0.9;
+        }
+
+        /* Main Content */
+        .main-content {
+            padding: 25px 30px;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .section-title i {
+            font-size: 20px;
+        }
+
+        .section-divider {
+            height: 2px;
+            background: linear-gradient(to right, var(--primary-color), transparent);
+            margin-bottom: 18px;
+            width: 40px;
+        }
+
+        /* About Section */
+        .about {
+            text-align: justify;
+            font-size: 14px;
+            line-height: 1.6;
+            color: var(--text-dark);
+        }
+
+        /* Education Section */
+        .education {
+            background: var(--bg-light);
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .education h3 {
+            font-size: 16px;
+            color: var(--text-dark);
+            margin-bottom: 5px;
+        }
+
+        .education p {
+            color: var(--text-light);
+            font-size: 13px;
+        }
+
+        /* Skills Section - Grid Layout */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .skill-item {
+            background: white;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 12px;
+            text-align: center;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+
+        .skill-item:hover {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+        }
+
+        .skill-item i {
+            font-size: 24px;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .skill-item.typescript i {
+            color: #3178c6;
+        }
+
+        .skill-item.javascript i {
+            color: #f7df1e;
+        }
+
+        .skill-item.python i {
+            color: #3776ab;
+        }
+
+        .skill-item.golang i {
+            color: #00add8;
+        }
+
+        .skill-item.php i {
+            color: #777bb4;
+        }
+
+        .skill-item.java i {
+            color: #007396;
+        }
+
+        .skill-item.dart i {
+            color: #0175c2;
+        }
+
+        .skill-item.bash i {
+            color: #4eaa25;
+        }
+
+        .skill-item.cplusplus i {
+            color: #00599c;
+        }
+
+        .skill-name {
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        /* Framework Skills Section */
+        .framework-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+            gap: 12px;
+        }
+
+        .framework-item {
+            background: white;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 12px;
+            text-align: center;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+
+        .framework-item:hover {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+        }
+
+        .framework-item i {
+            font-size: 24px;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .framework-name {
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        /* Tools Section - Separated Categories */
+        .tools-section {
+            margin-bottom: 20px;
+        }
+
+        .frontend-tools {
+            margin-bottom: 15px;
+        }
+
+        .backend-tools {
+            margin-bottom: 15px;
+        }
+
+        .devops-tools {
+            margin-bottom: 15px;
+        }
+
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+            gap: 12px;
+        }
+
+        .tool-item {
+            background: white;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 12px;
+            text-align: center;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+
+        .tool-item:hover {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+        }
+
+        .tool-item i {
+            font-size: 24px;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .tool-item.vscode i {
+            color: #007acc;
+        }
+
+        .tool-item.postman i {
+            color: #ff6c37;
+        }
+
+        .tool-item.npm i {
+            color: #cb3837;
+        }
+
+        .tool-item.git i {
+            color: #f05032;
+        }
+
+        .tool-item.docker i {
+            color: #2496ed;
+        }
+
+        .tool-item.kubernetes i {
+            color: #326ce5;
+        }
+
+        .tool-item.jenkins i {
+            color: #d33833;
+        }
+
+        .tool-item.terraform i {
+            color: #7b42f6;
+        }
+
+        .tool-item.ansible i {
+            color: #ee0000;
+        }
+
+        .tool-item.aws i {
+            color: #ff9900;
+        }
+
+        .tool-item.gcp i {
+            color: #4285f4;
+        }
+
+        .tool-item.prometheus i {
+            color: #e6522c;
+        }
+
+        .tool-item.grafana i {
+            color: #f46800;
+        }
+
+        .tool-item.elastic i {
+            color: #005571;
+        }
+
+        .tool-item.rabbitmq i {
+            color: #ff6600;
+        }
+
+        .tool-name {
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        /* Database Section */
+        .database-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+            gap: 12px;
+        }
+
+        .database-item {
+            background: white;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 12px;
+            text-align: center;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+
+        .database-item:hover {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+        }
+
+        .database-item i {
+            font-size: 24px;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .database-item.postgresql i {
+            color: #336791;
+        }
+
+        .database-item.mysql i {
+            color: #00758f;
+        }
+
+        .database-item.mongodb i {
+            color: #47a248;
+        }
+
+        .database-item.redis i {
+            color: #dc382d;
+        }
+
+        .database-name {
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        /* Experience Section */
+        .experience-timeline {
+            position: relative;
+            padding-left: 25px;
+        }
+
+        .experience-timeline::before {
+            content: '';
+            position: absolute;
+            left: 6px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--border-color);
+        }
+
+        .job-card {
+            position: relative;
+            background: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 18px;
+            margin-bottom: 18px;
+            transition: all 0.3s ease;
+        }
+
+        .job-card:hover {
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+            border-color: var(--primary-color);
+        }
+
+        .job-card::before {
+            content: '';
+            position: absolute;
+            left: -31px;
+            top: 18px;
+            width: 10px;
+            height: 10px;
+            background: var(--primary-color);
+            border-radius: 50%;
+            border: 3px solid var(--bg-white);
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 12px;
+        }
+
+        .job-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .job-company {
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: 3px;
+            font-size: 14px;
+        }
+
+        .job-date {
+            color: var(--text-light);
+            font-size: 12px;
+            white-space: nowrap;
+        }
+
+        .job-description ul {
+            padding-left: 18px;
+            margin-top: 8px;
+        }
+
+        .job-description li {
+            margin-bottom: 5px;
+            color: var(--text-dark);
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        .job-description li::marker {
+            color: var(--primary-color);
+        }
+
+        /* New Job Card Styling */
+        .job-card.new {
+            border-left: 4px solid var(--success-color);
+            background: linear-gradient(to right, rgba(16, 185, 129, 0.05), transparent);
+        }
+
+        .job-card.new .job-title {
+            color: var(--success-color);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 15px;
+            }
+
+            .contact-info {
+                text-align: center;
+            }
+
+            .main-content {
+                padding: 20px 25px;
+            }
+
+            .skills-grid, .framework-grid, .tools-grid, .database-grid {
+                grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            }
+
+            .experience-timeline {
+                padding-left: 20px;
+            }
+
+            .job-card::before {
+                left: -26px;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                background: white;
+            }
+
+            .container {
+                box-shadow: none;
+                margin: 0;
+                padding: 0;
+            }
+
+            .header {
+                background: var(--primary-color) !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="header-content">
+                <div class="name-section">
+                    <h1>DWI SURDIANA</h1>
+                    <p class="subtitle">Full Stack & DevOps Engineer</p>
+                </div>
+                <div class="contact-info">
+                    <p><i class="fas fa-envelope"></i> dwisurdiana88@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +62 851-7422-0366</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Pojok salak, Kabupaten Bogor</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Tentang Saya Section -->
+            <section class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-user"></i> Tentang Saya
+                </h2>
+                <div class="section-divider"></div>
+                <div class="about">
+                    <p>
+                        Berlatar belakang pekerjaan sebagai Programmer selama lebih dari 7 tahun, serta berpengalaman sebagai DevOps/Infrastructure Engineer selama 6 tahun dan di bidang Keamanan Siber (Cybersecurity) selama 4 tahun. Selama perjalanan karier tersebut, telah menangani berbagai permasalahan teknis dan strategis di berbagai sektor mulai dari instansi pemerintah, startup digital, hingga perusahaan berskala nasional.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Pendidikan Section -->
+            <section class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-graduation-cap"></i> Pendidikan
+                </h2>
+                <div class="section-divider"></div>
+                <div class="education">
+                    <h3>UNIVERSITAS TEKNOLOGI BANDUNG</h3>
+                    <p>S1 - Teknik Informatika</p>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-code"></i> Pengalaman Bahasa Pemrograman & Framework
+                </h2>
+                <div class="section-divider"></div>
+                
+                <!-- Bahasa Pemrograman -->
+                <h3 style="color: var(--text-dark); margin-bottom: 12px; font-size: 15px;">
+                    <i class="fas fa-laptop-code"></i> Bahasa Pemrograman
+                </h3>
+                <div class="skills-grid">
+                    <div class="skill-item typescript">
+                        <i class="fab fa-js-square"></i>
+                        <div class="skill-name">TypeScript</div>
+                    </div>
+                    <div class="skill-item javascript">
+                        <i class="fab fa-js-square"></i>
+                        <div class="skill-name">JavaScript</div>
+                    </div>
+                    <div class="skill-item python">
+                        <i class="fab fa-python"></i>
+                        <div class="skill-name">Python</div>
+                    </div>
+                    <div class="skill-item golang">
+                        <i class="fas fa-code"></i>
+                        <div class="skill-name">Go</div>
+                    </div>
+                    <div class="skill-item php">
+                        <i class="fab fa-php"></i>
+                        <div class="skill-name">PHP</div>
+                    </div>
+                    <div class="skill-item java">
+                        <i class="fab fa-java"></i>
+                        <div class="skill-name">Java</div>
+                    </div>
+                    <div class="skill-item dart">
+                        <i class="fas fa-mobile-alt"></i>
+                        <div class="skill-name">Dart</div>
+                    </div>
+                    <div class="skill-item bash">
+                        <i class="fas fa-terminal"></i>
+                        <div class="skill-name">Bash</div>
+                    </div>
+                    <div class="skill-item cplusplus">
+                        <i class="fas fa-code"></i>
+                        <div class="skill-name">C++</div>
+                    </div>
+                </div>
+
+                <!-- Framework & Library -->
+                <h3 style="color: var(--text-dark); margin: 20px 0 12px; font-size: 15px;">
+                    <i class="fas fa-layer-group"></i> Framework & Library
+                </h3>
+                <div class="framework-grid">
+                    <div class="framework-item">
+                        <i class="fab fa-react"></i>
+                        <div class="framework-name">React.js</div>
+                    </div>
+                    <div class="framework-item">
+                        <i class="fab fa-vuejs"></i>
+                        <div class="framework-name">Vue.js</div>
+                    </div>
+                    <div class="framework-item">
+                        <i class="fas fa-code"></i>
+                        <div class="framework-name">Next.js</div>
+                    </div>
+                    <div class="framework-item">
+                        <i class="fab fa-node-js"></i>
+                        <div class="framework-name">Express.js</div>
+                    </div>
+                    <div class="framework-item">
+                        <i class="fab fa-laravel"></i>
+                        <div class="framework-name">Laravel</div>
+                    </div>
+                    <div class="framework-item">
+                        <i class="fas fa-cube"></i>
+                        <div class="framework-name">Lumen</div>
+                    </div>
+                    <div class="framework-item">
+                        <i class="fas fa-code-branch"></i>
+                        <div class="framework-name">CodeIgniter</div>
+                    </div>
+                    <div class="framework-item">
+                        <i class="fas fa-server"></i>
+                        <div class="framework-name">GIN</div>
+                    </div>
+                    <div class="framework-item">
+                        <i class="fas fa-project-diagram"></i>
+                        <div class="framework-name">Fiber</div>
+                    </div>
+                    <div class="framework-item">
+                        <i class="fab fa-python"></i>
+                        <div class="framework-name">Django</div>
+                    </div>
+                    <div class="framework-item">
+                        <i class="fas fa-flask"></i>
+                        <div class="framework-name">Flask</div>
+                    </div>
+                    <div class="framework-item">
+                        <i class="fas fa-mobile-alt"></i>
+                        <div class="framework-name">Flutter</div>
+                    </div>
+                    <div class="framework-item">
+                        <i class="fas fa-leaf"></i>
+                        <div class="framework-name">Spring Boot</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tools & Database Section -->
+            <section class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-tools"></i> Tools & Database
+                </h2>
+                <div class="section-divider"></div>
+                
+                <!-- Frontend Tools -->
+                <h3 style="color: var(--text-dark); margin-bottom: 12px; font-size: 15px;">
+                    <i class="fas fa-paint-brush"></i> Frontend Tools
+                </h3>
+                <div class="frontend-tools">
+                    <div class="tools-grid">
+                        <div class="tool-item vscode">
+                            <i class="fas fa-code"></i>
+                            <div class="tool-name">VS Code</div>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-palette"></i>
+                            <div class="tool-name">Android Studio</div>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-swatchbook"></i>
+                            <div class="tool-name">Postman</div>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-code-branch"></i>
+                            <div class="tool-name">Git</div>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-project-diagram"></i>
+                            <div class="tool-name">NPM</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend Tools -->
+                <h3 style="color: var(--text-dark); margin-bottom: 12px; font-size: 15px;">
+                    <i class="fas fa-server"></i> Backend Tools
+                </h3>
+                <div class="backend-tools">
+                    <div class="tools-grid">
+                        <div class="tool-item">
+                            <i class="fas fa-database"></i>
+                            <div class="tool-name">Node.js</div>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-cube"></i>
+                            <div class="tool-name">Composer</div>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-exchange-alt"></i>
+                            <div class="tool-name">RabbitMQ</div>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-file-archive"></i>
+                            <div class="tool-name">Docker</div>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <div class="tool-name">Android Studio</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DevOps & Infrastructure Tools -->
+                <h3 style="color: var(--text-dark); margin-bottom: 12px; font-size: 15px;">
+                    <i class="fas fa-cogs"></i> DevOps & Infrastructure
+                </h3>
+                <div class="devops-tools">
+                    <div class="tools-grid">
+                        <div class="tool-item kubernetes">
+                            <i class="fas fa-dharmachakra"></i>
+                            <div class="tool-name">Kubernetes</div>
+                        </div>
+                        <div class="tool-item jenkins">
+                            <i class="fas fa-cogs"></i>
+                            <div class="tool-name">Jenkins</div>
+                        </div>
+                        <div class="tool-item terraform">
+                            <i class="fas fa-infinity"></i>
+                            <div class="tool-name">Terraform</div>
+                        </div>
+                        <div class="tool-item ansible">
+                            <i class="fas fa-robot"></i>
+                            <div class="tool-name">Ansible</div>
+                        </div>
+                        <div class="tool-item aws">
+                            <i class="fab fa-aws"></i>
+                            <div class="tool-name">AWS</div>
+                        </div>
+                        <div class="tool-item gcp">
+                            <i class="fab fa-google"></i>
+                            <div class="tool-name">GCP</div>
+                        </div>
+                        <div class="tool-item prometheus">
+                            <i class="fas fa-chart-line"></i>
+                            <div class="tool-name">Prometheus</div>
+                        </div>
+                        <div class="tool-item grafana">
+                            <i class="fas fa-chart-area"></i>
+                            <div class="tool-name">Grafana</div>
+                        </div>
+                        <div class="tool-item elastic">
+                            <i class="fas fa-search"></i>
+                            <div class="tool-name">Elasticsearch</div>
+                        </div>
+                        <div class="tool-item rabbitmq">
+                            <i class="fas fa-exchange-alt"></i>
+                            <div class="tool-name">RabbitMQ</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Database -->
+                <h3 style="color: var(--text-dark); margin: 20px 0 12px; font-size: 15px;">
+                    <i class="fas fa-database"></i> Database
+                </h3>
+                <div class="database-grid">
+                    <div class="database-item postgresql">
+                        <i class="fas fa-database"></i>
+                        <div class="database-name">PostgreSQL</div>
+                    </div>
+                    <div class="database-item mysql">
+                        <i class="fas fa-database"></i>
+                        <div class="database-name">MySQL</div>
+                    </div>
+                    <div class="database-item mongodb">
+                        <i class="fas fa-leaf"></i>
+                        <div class="database-name">MongoDB</div>
+                    </div>
+                    <div class="database-item redis">
+                        <i class="fas fa-bolt"></i>
+                        <div class="database-name">Redis</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pengalaman Kerja Section -->
+            <section class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-briefcase"></i> Pengalaman Kerja
+                </h2>
+                <div class="section-divider"></div>
+                <div class="experience-timeline">
+                    <!-- PT. Badr Interactive - Terbaru -->
+                    <div class="job-card new">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">Backend Developer</h3>
+                                <p class="job-company">PT. BADR INTERACTIVE</p>
+                            </div>
+                            <span class="job-date">Jul 2025 - Mar 2026</span>
+                        </div>
+                        <div class="job-description">
+                            <ul>
+                                <li>Merancang dan mengembangkan fitur baru dan memperbarui untuk asset pada aplikasi smile</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- PT. Payphone Digital Creatif -->
+                    <div class="job-card">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">DevOps Engineer & Full Stack Developer</h3>
+                                <p class="job-company">PT. Payphone Digital Creatif</p>
+                            </div>
+                            <span class="job-date">Jan 2023 - Mar 2025</span>
+                        </div>
+                        <div class="job-description">
+                            <ul>
+                                <li>Merancang infrastruktur Kubernetes On-Premise yang skalabel</li>
+                                <li>Membangun dan mengelola pipeline CI/CD otomatis</li>
+                                <li>Optimasi performa aplikasi superapps untuk jutaan pengguna</li>
+                                <li>Implementasi clustering database dengan beban tinggi</li>
+                                <li>Monitoring & Alerting menggunakan Prometheus & Grafana</li>
+                                <li>Pengembangan RESTful API dan optimasi backend</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Kementrian Pendidikan -->
+                    <div class="job-card">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">DevOps Engineer & Infrastructure Engineer</h3>
+                                <p class="job-company">Kementrian Pendidikan Dasar & Menengah</p>
+                            </div>
+                            <span class="job-date">Jan 2025 - Jun 2025</span>
+                        </div>
+                        <div class="job-description">
+                            <ul>
+                                <li>Merancang blueprint server Kubernetes On-Premise</li>
+                                <li>Menentukan stack teknologi untuk infrastruktur</li>
+                                <li>Membuat SOP untuk maintenance dan handling insiden</li>
+                                <li>Provisioning database cluster dengan beban tinggi</li>
+                                <li>Monitoring seluruh cluster dan sistem</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- PT. Matrica Consulting -->
+                    <div class="job-card">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">DevOps Engineer & Infrastructure Engineer</h3>
+                                <p class="job-company">PT. Matrica Consulting Service</p>
+                            </div>
+                            <span class="job-date">Sep 2024 - May 2025</span>
+                        </div>
+                        <div class="job-description">
+                            <ul>
+                                <li>Merancang kebutuhan server client yang optimal</li>
+                                <li>Maintenance dan update teknologi server</li>
+                                <li>Membangun pipeline CI/CD untuk setiap server client</li>
+                                <li>Pembuatan dokumentasi aplikasi dan SOP</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- PT. Infokes Indonesia -->
+                    <div class="job-card">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">DevOps Engineer & Infrastructure Engineer</h3>
+                                <p class="job-company">PT. Infokes Indonesia</p>
+                            </div>
+                            <span class="job-date">Sep 2023 - Aug 2024</span>
+                        </div>
+                        <div class="job-description">
+                            <ul>
+                                <li>Mengelola ratusan server untuk prevent downtime</li>
+                                <li>Monitoring log dan insiden untuk minimalkan bug</li>
+                                <li>Update server dan teknologi dari OS hingga aplikasi</li>
+                                <li>Develop bash script untuk otomatisasi laporan</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- CV. Dian Global Tech -->
+                    <div class="job-card">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">DevOps Engineer & Full Stack Developer</h3>
+                                <p class="job-company">CV. Dian Global Tech</p>
+                            </div>
+                            <span class="job-date">Mar 2020 - Sep 2023</span>
+                        </div>
+                        <div class="job-description">
+                            <ul>
+                                <li>Merancang infrastruktur Cloud & On-Premise</li>
+                                <li>Implementasi Infrastructure as Code (IaC)</li>
+                                <li>Performa testing dengan K6</li>
+                                <li>Clustering aplikasi untuk skala jutaan pengguna</li>
+                                <li>Optimasi aplikasi monolith ke arktitektur modern</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Mabes TNI -->
+                    <div class="job-card">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">DevOps, Infrastructure & Security Engineer</h3>
+                                <p class="job-company">Mabes TNI</p>
+                            </div>
+                            <span class="job-date">Jun 2020 - Sep 2021</span>
+                        </div>
+                        <div class="job-description">
+                            <ul>
+                                <li>Konfigurasi Firewall F5 untuk jaringan enterprise</li>
+                                <li>Setup Kubernetes On-Premise untuk production</li>
+                                <li>Implementasi security dan pentest aplikasi</li>
+                                <li>Performance testing dengan K6</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- PT. Icommits Karya Solusi -->
+                    <div class="job-card">
+                        <div class="job-header">
+                            <div>
+                                <h3 class="job-title">DevOps & Full Stack Developer</h3>
+                                <p class="job-company">PT. Icommits Karya Solusi</p>
+                            </div>
+                            <span class="job-date">Jan 2018 - Jan 2024</span>
+                        </div>
+                        <div class="job-description">
+                            <ul>
+                                <li>Implementasi Infrastructure as Code (IaC)</li>
+                                <li>Container orchestration dengan Docker & Kubernetes</li>
+                                <li>Pembangunan pipeline CI/CD otomatis</li>
+                                <li>Optimasi performa backend dan database</li>
+                                <li>Maintenance aplikasi monolite skala besar</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        // Smooth scroll for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
